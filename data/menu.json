@@ -1,0 +1,11 @@
+{
+  "_note": "Edit to match the dishes you actually serve. portion_g = weight of one standard serving (weigh it once). prompt = plain English words the detector looks for. cost_per_kg in INR.",
+  "dishes": [
+    {"name": "rice",  "prompt": "white rice",              "portion_g": 150, "cost_per_kg": 60},
+    {"name": "dal",   "prompt": "yellow lentil curry",     "portion_g": 150, "cost_per_kg": 120},
+    {"name": "roti",  "prompt": "flatbread",               "portion_g": 80,  "cost_per_kg": 80},
+    {"name": "sabzi", "prompt": "vegetable curry",         "portion_g": 120, "cost_per_kg": 100},
+    {"name": "curd",  "prompt": "white yogurt",            "portion_g": 100, "cost_per_kg": 70},
+    {"name": "salad", "prompt": "sliced raw vegetables",   "portion_g": 60,  "cost_per_kg": 60}
+  ]
+}
